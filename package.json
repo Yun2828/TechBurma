@@ -1,0 +1,23 @@
+{
+  "name": "techburma",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Yun2828/TechBurma#readme",
+  "bugs": {
+    "url": "https://github.com/Yun2828/TechBurma/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yun2828/TechBurma.git"
+  },
+  "license": "ISC",
+  "author": "Yun Waddy Oo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "workspaces": [
+	"packages/*"
+  ]
+}
